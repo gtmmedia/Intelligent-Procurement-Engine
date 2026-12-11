@@ -1,0 +1,8 @@
+supplier: Apex Components (synthetic)
+currency: INR
+shipping: 500
+tax_rate: 0.18
+lead_days: 7
+sku,quantity,unit_price
+BEARING-6204,100,100
+BOLT-M8,200,5

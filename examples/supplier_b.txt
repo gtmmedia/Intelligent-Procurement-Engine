@@ -1,0 +1,8 @@
+supplier: Meridian Supplies (synthetic)
+currency: INR
+shipping: 1000
+tax_rate: 0.18
+lead_days: 9
+sku,quantity,unit_price
+BEARING-6204,100,90
+BOLT-M8,200,6

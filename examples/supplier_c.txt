@@ -1,0 +1,8 @@
+supplier: Delayed Parts (synthetic)
+currency: INR
+shipping: 0
+tax_rate: 0.18
+lead_days: 20
+sku,quantity,unit_price
+BEARING-6204,100,80
+BOLT-M8,200,4

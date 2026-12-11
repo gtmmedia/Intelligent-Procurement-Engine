@@ -1,0 +1,199 @@
+{
+  "status": "human_review_required",
+  "recommended_candidate": "Meridian Supplies (synthetic)",
+  "eligible_ranking": [
+    "Meridian Supplies (synthetic)",
+    "Apex Components (synthetic)"
+  ],
+  "quotes": [
+    {
+      "supplier": "Apex Components (synthetic)",
+      "currency": "INR",
+      "lead_days": 7,
+      "subtotal": "11000",
+      "tax": "1980.00",
+      "shipping": "500",
+      "total": "13480.00",
+      "eligible": true,
+      "flags": [],
+      "items": [
+        {
+          "sku": "BEARING-6204",
+          "quantity": "100",
+          "unit_price": "100",
+          "evidence": {
+            "source": "supplier_a.txt",
+            "line": 7,
+            "text": "BEARING-6204,100,100"
+          }
+        },
+        {
+          "sku": "BOLT-M8",
+          "quantity": "200",
+          "unit_price": "5",
+          "evidence": {
+            "source": "supplier_a.txt",
+            "line": 8,
+            "text": "BOLT-M8,200,5"
+          }
+        }
+      ],
+      "terms_evidence": [
+        {
+          "source": "supplier_a.txt",
+          "line": 1,
+          "text": "supplier: Apex Components (synthetic)"
+        },
+        {
+          "source": "supplier_a.txt",
+          "line": 2,
+          "text": "currency: INR"
+        },
+        {
+          "source": "supplier_a.txt",
+          "line": 3,
+          "text": "shipping: 500"
+        },
+        {
+          "source": "supplier_a.txt",
+          "line": 4,
+          "text": "tax_rate: 0.18"
+        },
+        {
+          "source": "supplier_a.txt",
+          "line": 5,
+          "text": "lead_days: 7"
+        }
+      ]
+    },
+    {
+      "supplier": "Meridian Supplies (synthetic)",
+      "currency": "INR",
+      "lead_days": 9,
+      "subtotal": "10200",
+      "tax": "1836.00",
+      "shipping": "1000",
+      "total": "13036.00",
+      "eligible": true,
+      "flags": [],
+      "items": [
+        {
+          "sku": "BEARING-6204",
+          "quantity": "100",
+          "unit_price": "90",
+          "evidence": {
+            "source": "supplier_b.txt",
+            "line": 7,
+            "text": "BEARING-6204,100,90"
+          }
+        },
+        {
+          "sku": "BOLT-M8",
+          "quantity": "200",
+          "unit_price": "6",
+          "evidence": {
+            "source": "supplier_b.txt",
+            "line": 8,
+            "text": "BOLT-M8,200,6"
+          }
+        }
+      ],
+      "terms_evidence": [
+        {
+          "source": "supplier_b.txt",
+          "line": 1,
+          "text": "supplier: Meridian Supplies (synthetic)"
+        },
+        {
+          "source": "supplier_b.txt",
+          "line": 2,
+          "text": "currency: INR"
+        },
+        {
+          "source": "supplier_b.txt",
+          "line": 3,
+          "text": "shipping: 1000"
+        },
+        {
+          "source": "supplier_b.txt",
+          "line": 4,
+          "text": "tax_rate: 0.18"
+        },
+        {
+          "source": "supplier_b.txt",
+          "line": 5,
+          "text": "lead_days: 9"
+        }
+      ]
+    },
+    {
+      "supplier": "Delayed Parts (synthetic)",
+      "currency": "INR",
+      "lead_days": 20,
+      "subtotal": "8800",
+      "tax": "1584.00",
+      "shipping": "0",
+      "total": "10384.00",
+      "eligible": false,
+      "flags": [
+        "lead_time_exceeded"
+      ],
+      "items": [
+        {
+          "sku": "BEARING-6204",
+          "quantity": "100",
+          "unit_price": "80",
+          "evidence": {
+            "source": "supplier_c.txt",
+            "line": 7,
+            "text": "BEARING-6204,100,80"
+          }
+        },
+        {
+          "sku": "BOLT-M8",
+          "quantity": "200",
+          "unit_price": "4",
+          "evidence": {
+            "source": "supplier_c.txt",
+            "line": 8,
+            "text": "BOLT-M8,200,4"
+          }
+        }
+      ],
+      "terms_evidence": [
+        {
+          "source": "supplier_c.txt",
+          "line": 1,
+          "text": "supplier: Delayed Parts (synthetic)"
+        },
+        {
+          "source": "supplier_c.txt",
+          "line": 2,
+          "text": "currency: INR"
+        },
+        {
+          "source": "supplier_c.txt",
+          "line": 3,
+          "text": "shipping: 0"
+        },
+        {
+          "source": "supplier_c.txt",
+          "line": 4,
+          "text": "tax_rate: 0.18"
+        },
+        {
+          "source": "supplier_c.txt",
+          "line": 5,
+          "text": "lead_days: 20"
+        }
+      ]
+    }
+  ],
+  "assumptions": [
+    "exact SKU and quantity match",
+    "single currency",
+    "tax on subtotal only",
+    "no purchase order is issued"
+  ],
+  "rejected_sources": []
+}
